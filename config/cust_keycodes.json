@@ -1,7 +1,7 @@
 [
 	{
 		"names": [
-			"HYPER"
+			"LC(LS(LA(LGUI)))"
 		],
 		"description": "Hyper (Ctrl+Shift+Alt+Gui)",
 		"clarify": false,
@@ -18,7 +18,7 @@
 	},
 	{
 		"names": [
-			"MEH"
+			"LC(LS(LALT))"
 		],
 		"description": "Meh (Ctrl+Shift+Alt)",
 		"clarify": false,
