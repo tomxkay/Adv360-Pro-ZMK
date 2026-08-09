@@ -20,8 +20,13 @@
 #include <dt-bindings/zmk/backlight.h>
 #include <dt-bindings/zmk/pointing.h>
 
-/* Hyper = LC(LS(LA(LGUI))) = Ctrl+Shift+Alt+Gui
- * Meh   = LC(LS(LALT))     = Ctrl+Shift+Alt
+/* Modifier stacks used on the thumb clusters / inner columns:
+ *   LC(LS(LA(LGUI)))  Hyper  = Ctrl+Shift+Alt+Gui        (pos 34)
+ *   LC(LS(LALT))      Meh    = Ctrl+Shift+Alt            (pos 39, 53)
+ *   LC(LS(LGUI))             = Ctrl+Shift+Cmd            (pos 36)
+ *     ^ NOT filler: this is the macOS "capture selection to clipboard"
+ *       modifier set. Ctrl+Shift+Cmd+4 is the screen-snippet shortcut.
+ *
  * Written out literally rather than via #define: the keymap-editor has no
  * C preprocessor and renders a #define'd name as an undefined keycode.
  */
@@ -51,8 +56,8 @@
             bindings = <
  &kp EQUAL     &kp N1        &kp N2    &kp N3     &kp N4  &kp N5                          &tog 1                                                                                           &mo 3  &kp N6  &kp N7     &kp N8    &kp N9    &kp N0  &kp MINUS
    &kp TAB      &kp Q         &kp W     &kp E      &kp R   &kp T                           &none                                                                                           &none   &kp Y   &kp U      &kp I     &kp O     &kp P   &kp BSLH
-  &kp CAPS      &kp A         &kp S     &kp D      &kp F   &kp G            &kp LC(LS(LA(LGUI)))      &kp LCTRL  &kp LC(LS(LALT))                          &kp RGUI  &kp RCTRL  &kp LC(LS(LALT))   &kp H   &kp J      &kp K     &kp L  &kp SEMI    &kp SQT
- &kp LSHFT      &kp Z         &kp X     &kp C      &kp V   &kp B                                                       &kp RETURN              &kp LC(LS(LA(LGUI)))                                &kp N   &kp M  &kp COMMA   &kp DOT  &kp FSLH  &kp RSHFT
+  &kp CAPS      &kp A         &kp S     &kp D      &kp F   &kp G            &kp LC(LS(LA(LGUI)))      &kp LCTRL  &kp LC(LS(LGUI))                          &kp RGUI  &kp RCTRL  &kp LC(LS(LALT))   &kp H   &kp J      &kp K     &kp L  &kp SEMI    &kp SQT
+ &kp LSHFT      &kp Z         &kp X     &kp C      &kp V   &kp B                                                       &kp RETURN                  &kp LC(LS(LALT))                                &kp N   &kp M  &kp COMMA   &kp DOT  &kp FSLH  &kp RSHFT
      &mo 2  &kp GRAVE  &kp LEFT_ALT  &kp LEFT  &kp RIGHT                               &kp SPACE  &kp BACKSPACE  &kp LEFT_COMMAND                         &kp RCTRL      &mo 4        &kp RETURN          &kp UP   &kp DOWN  &kp LBKT  &kp RBKT      &mo 2
             >;
         };
