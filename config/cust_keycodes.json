@@ -1,9 +1,9 @@
 [
 	{
 		"names": [
-			"LCTRL(LS(LA(LGUI)))"
+			"HYPER"
 		],
-		"description": "LCTRL(LS(LA(LGUI)))",
+		"description": "Hyper (Ctrl+Shift+Alt+Gui)",
 		"clarify": false,
 		"documentation": "",
 		"os": {
@@ -18,9 +18,9 @@
 	},
 	{
 		"names": [
-			"LCTRL(LS(LALT)"
+			"MEH"
 		],
-		"description": "LCTRL(LS(LALT)",
+		"description": "Meh (Ctrl+Shift+Alt)",
 		"clarify": false,
 		"documentation": "",
 		"os": {
